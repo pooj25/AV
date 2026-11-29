@@ -1,0 +1,10 @@
+{
+  "name": "av-fashion",
+  "version": "1.0.0",
+  "description": "AV Fashion Boutique & Tailoring Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo 'Build successful'"
+  }
+}
