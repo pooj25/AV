@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <!-- Dark brick wall pattern -->
+    <pattern id="brickWall" width="60" height="30" patternUnits="userSpaceOnUse">
+      <rect width="60" height="30" fill="#0d091a"/>
+      <!-- Bricks row 1 -->
+      <rect x="1" y="1" width="58" height="13" fill="#140f24" rx="1"/>
+      <!-- Bricks row 2 staggered -->
+      <rect x="1" y="16" width="28" height="13" fill="#140f24" rx="1"/>
+      <rect x="31" y="16" width="28" height="13" fill="#140f24" rx="1"/>
+      <!-- Mortar lines -->
+      <path d="M 0 0 L 60 0 M 0 15 L 60 15 M 0 30 L 60 30 M 0 0 L 0 15 M 60 0 L 60 15 M 30 15 L 30 30" stroke="#080511" stroke-width="2"/>
+    </pattern>
+
+    <!-- Cyan Neon Glow Filter -->
+    <filter id="glow-cyan" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur1" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur2" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="15" result="blur3" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="25" result="blur4" />
+      <feMerge>
+        <feMergeNode in="blur4" />
+        <feMergeNode in="blur3" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Pink/Magenta Neon Glow Filter -->
+    <filter id="glow-pink" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur1" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur2" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="14" result="blur3" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="blur4" />
+      <feMerge>
+        <feMergeNode in="blur4" />
+        <feMergeNode in="blur3" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- White Glow Filter -->
+    <filter id="glow-white" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur1" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background Wall -->
+  <rect width="600" height="600" fill="url(#brickWall)" rx="24"/>
+  
+  <!-- Subtle ambient glow in center -->
+  <circle cx="280" cy="300" r="240" fill="#00d4ff" opacity="0.06"/>
+  <circle cx="340" cy="320" r="200" fill="#ff1493" opacity="0.08"/>
+
+  <!-- ==================== NEON SCISSORS ==================== -->
+  <g id="scissors" transform="translate(145, 110) rotate(-15)">
+    <!-- Blade 1 (Left open blade) -->
+    <!-- Cyan glow backdrop -->
+    <path d="M 50 20 L 70 230 L 58 230 Z" fill="#00f0ff" opacity="0.3" filter="url(#glow-cyan)"/>
+    <path d="M 50 20 L 70 230 L 58 230 Z" fill="none" stroke="#00f0ff" stroke-width="7" stroke-linejoin="round" filter="url(#glow-cyan)"/>
+    <path d="M 50 20 L 70 230 L 58 230 Z" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Blade 2 (Right open blade) -->
+    <path d="M 120 40 L 70 230 L 82 230 Z" fill="#00f0ff" opacity="0.3" filter="url(#glow-cyan)"/>
+    <path d="M 120 40 L 70 230 L 82 230 Z" fill="none" stroke="#00f0ff" stroke-width="7" stroke-linejoin="round" filter="url(#glow-cyan)"/>
+    <path d="M 120 40 L 70 230 L 82 230 Z" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Pivot screw -->
+    <circle cx="70" cy="225" r="8" fill="#140f24" stroke="#00f0ff" stroke-width="3" filter="url(#glow-cyan)"/>
+    <circle cx="70" cy="225" r="4" fill="#ffffff"/>
+
+    <!-- Pink Handle 1 (Left Loop) -->
+    <!-- Neon Tube Underglow -->
+    <path d="M 62 235 C 50 260 20 290 20 330 C 20 375 55 400 90 395 C 120 390 125 350 100 330 C 85 315 70 270 70 245" 
+          fill="none" stroke="#ff2a8d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-pink)"/>
+    <!-- Core white wire -->
+    <path d="M 62 235 C 50 260 20 290 20 330 C 20 375 55 400 90 395 C 120 390 125 350 100 330 C 85 315 70 270 70 245" 
+          fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Pink Handle 2 (Right Elongated Loop) -->
+    <!-- Neon Tube Underglow -->
+    <path d="M 78 235 C 95 260 135 290 145 330 C 158 375 130 420 85 415 C 65 410 75 365 105 345 C 120 330 80 270 70 245" 
+          fill="none" stroke="#ff2a8d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-pink)"/>
+    <!-- Core white wire -->
+    <path d="M 78 235 C 95 260 135 290 145 330 C 158 375 130 420 85 415 C 65 410 75 365 105 345 C 120 330 80 270 70 245" 
+          fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ==================== NEON TEXT "AV Fashion" ==================== -->
+  
+  <!-- "AV" Big Stylish Neon Monogram -->
+  <g id="av-letters" transform="translate(285, 205)">
+    <!-- Cyan glow text for AV -->
+    <text x="0" y="0" font-family="'Brush Script MT', 'Great Vibes', cursive, sans-serif" font-size="78" font-style="italic" font-weight="bold" fill="none" stroke="#00f0ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-cyan)">
+      AV
+    </text>
+    <text x="0" y="0" font-family="'Brush Script MT', 'Great Vibes', cursive, sans-serif" font-size="78" font-style="italic" font-weight="bold" fill="#ffffff" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      AV
+    </text>
+  </g>
+
+  <!-- "Fashion" Script Neon Text -->
+  <g id="fashion-word" transform="translate(260, 280)">
+    <text x="0" y="0" font-family="'Brush Script MT', 'Great Vibes', 'Playfair Display', cursive, sans-serif" font-size="72" font-style="italic" font-weight="bold" fill="none" stroke="#00f0ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-cyan)">
+      Fashion
+    </text>
+    <text x="0" y="0" font-family="'Brush Script MT', 'Great Vibes', 'Playfair Display', cursive, sans-serif" font-size="72" font-style="italic" font-weight="bold" fill="#ffffff" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      Fashion
+    </text>
+  </g>
+
+  <!-- "PREMIUM QUALITY" Neon Pink Tag -->
+  <g id="premium-quality" transform="translate(355, 330)">
+    <rect x="-10" y="-18" width="180" height="26" rx="6" fill="#140f24" stroke="#ff2a8d" stroke-width="2" opacity="0.6"/>
+    <text x="80" y="-1" text-anchor="middle" font-family="'Arial Black', sans-serif" font-size="14" font-weight="900" letter-spacing="3" fill="#ff2a8d" filter="url(#glow-pink)">
+      PREMIUM QUALITY
+    </text>
+    <text x="80" y="-1" text-anchor="middle" font-family="'Arial Black', sans-serif" font-size="14" font-weight="900" letter-spacing="3" fill="#ffffff">
+      PREMIUM QUALITY
+    </text>
+  </g>
+
+  <!-- "TAILOR & BOUTIQUE" Big Neon Text -->
+  <g id="tailor-shop" transform="translate(245, 420)">
+    <text x="0" y="0" font-family="'Brush Script MT', 'Great Vibes', cursive, sans-serif" font-size="64" font-style="italic" font-weight="bold" fill="none" stroke="#00f0ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-cyan)">
+      Tailor &amp; Boutique
+    </text>
+    <text x="0" y="0" font-family="'Brush Script MT', 'Great Vibes', cursive, sans-serif" font-size="64" font-style="italic" font-weight="bold" fill="#ffffff" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      Tailor &amp; Boutique
+    </text>
+
+    <!-- Subtitle Underline Ribbon -->
+    <path d="M -20 18 Q 120 38 280 18" fill="none" stroke="#00f0ff" stroke-width="5" stroke-linecap="round" filter="url(#glow-cyan)"/>
+    <path d="M -20 18 Q 120 38 280 18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtitle: LADIES & BABY SPECIALIST -->
+  <g id="specialist" transform="translate(300, 480)">
+    <text x="0" y="0" text-anchor="middle" font-family="'Arial', sans-serif" font-size="13" font-weight="bold" letter-spacing="5" fill="#ff2a8d" filter="url(#glow-pink)">
+      LADIES &amp; GIRL BABY COUTURE
+    </text>
+    <text x="0" y="0" text-anchor="middle" font-family="'Arial', sans-serif" font-size="13" font-weight="bold" letter-spacing="5" fill="#ffffff">
+      LADIES &amp; GIRL BABY COUTURE
+    </text>
+  </g>
+
+  <!-- ==================== GLOWING NEON STARS ==================== -->
+  <!-- Star 1 (Top Center) -->
+  <g transform="translate(280, 80) scale(0.9)" filter="url(#glow-white)">
+    <path d="M 0 -22 L 6 -6 L 22 0 L 6 6 L 0 22 L -6 6 L -22 0 L -6 -6 Z" fill="#ffffff" stroke="#00f0ff" stroke-width="2"/>
+  </g>
+
+  <!-- Star 2 (Left Bottom) -->
+  <g transform="translate(90, 380) scale(0.75)" filter="url(#glow-white)">
+    <path d="M 0 -22 L 6 -6 L 22 0 L 6 6 L 0 22 L -6 6 L -22 0 L -6 -6 Z" fill="#ffffff" stroke="#ff2a8d" stroke-width="2"/>
+  </g>
+
+  <!-- Star 3 (Right Bottom) -->
+  <g transform="translate(510, 440) scale(0.85)" filter="url(#glow-white)">
+    <path d="M 0 -22 L 6 -6 L 22 0 L 6 6 L 0 22 L -6 6 L -22 0 L -6 -6 Z" fill="#ffffff" stroke="#00f0ff" stroke-width="2"/>
+  </g>
+
+  <!-- Star 4 (Top Right) -->
+  <g transform="translate(520, 140) scale(0.7)" filter="url(#glow-white)">
+    <path d="M 0 -22 L 6 -6 L 22 0 L 6 6 L 0 22 L -6 6 L -22 0 L -6 -6 Z" fill="#ffffff" stroke="#ff2a8d" stroke-width="2"/>
+  </g>
+
+  <!-- Frame border with glowing corner bolts -->
+  <rect x="15" y="15" width="570" height="570" rx="18" fill="none" stroke="#251a3d" stroke-width="3"/>
+  <circle cx="28" cy="28" r="4" fill="#00f0ff" opacity="0.6"/>
+  <circle cx="572" cy="28" r="4" fill="#00f0ff" opacity="0.6"/>
+  <circle cx="28" cy="572" r="4" fill="#00f0ff" opacity="0.6"/>
+  <circle cx="572" cy="572" r="4" fill="#00f0ff" opacity="0.6"/>
+
+</svg>

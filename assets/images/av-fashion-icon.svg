@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradAV" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A1525" />
+      <stop offset="50%" stop-color="#B87865" />
+      <stop offset="100%" stop-color="#D49B89" />
+    </linearGradient>
+    <filter id="shadowAV" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#4A1525" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Circular background -->
+  <circle cx="100" cy="100" r="90" fill="url(#gradAV)" filter="url(#shadowAV)"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#FAF7F5" stroke-width="2.5" stroke-dasharray="6,4"/>
+
+  <!-- Scissors Icon -->
+  <g transform="translate(62, 52) scale(0.78)" stroke="#ffffff" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Blades -->
+    <path d="M 20 10 L 48 65 L 42 65 Z" fill="#ffffff" stroke-width="2"/>
+    <path d="M 75 15 L 48 65 L 54 65 Z" fill="#ffffff" stroke-width="2"/>
+    <circle cx="48" cy="65" r="4" fill="#4A1525"/>
+    <!-- Handles -->
+    <path d="M 42 68 C 30 75 10 90 15 110 C 20 125 45 125 50 105 C 52 95 48 80 48 68" stroke-width="4.5"/>
+    <path d="M 54 68 C 66 75 86 90 81 110 C 76 125 51 125 46 105 C 44 95 48 80 48 68" stroke-width="4.5"/>
+  </g>
+
+  <!-- Brand Text -->
+  <text x="100" y="162" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#ffffff">
+    AV FASHION
+  </text>
+</svg>

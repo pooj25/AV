@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="ta" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AV Fashion | Tailor & Boutique - Exclusive Ladies & Girl Baby Designer</title>
+  <meta name="description" content="Exclusive Ladies & Girl Baby Tailoring in your city. Bridal Aari Blouses, Mom-Daughter Combos, Baby Pattu Pavadai, Birthday Frocks & Perfect Fit Stitching.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            roseGold: '#D49B89',
+            roseGoldDark: '#B87865',
+            softBlush: '#FDF7F4',
+            deepPlum: '#4A1525',
+            goldAccent: '#D4AF37',
+            babyPink: '#FFF0F5',
+            creamBg: '#FAF6F0'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Poppins"', 'sans-serif'],
+            script: ['"Great Vibes"', 'cursive']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#FAF7F5] text-gray-800 font-sans antialiased selection:bg-roseGold selection:text-white">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-deepPlum text-white text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-2">
+        <span class="bg-roseGold text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">Special Offer</span>
+        <span>✨ Mom & Daughter Combo Dresses-க்கு 10% தள்ளுபடி! Express Delivery Available!</span>
+      </div>
+      <div class="flex items-center gap-4 text-xs">
+        <a href="tel:+919876543210" class="hover:text-roseGold transition flex items-center gap-1.5">
+          <i class="fa-solid fa-phone"></i> +91 98765 43210
+        </a>
+        <span class="text-gray-400">|</span>
+        <span class="flex items-center gap-1.5">
+          <i class="fa-regular fa-clock"></i> 9:30 AM - 8:30 PM (Mon-Sat)
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300" id="mainHeader">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <img src="assets/images/logo.png" alt="AV Fashion Logo" class="w-12 h-12 rounded-full shadow-md object-cover border border-amber-300/40 group-hover:scale-105 transition-transform">
+          <div>
+            <span class="font-serif font-bold text-2xl sm:text-3xl text-deepPlum block leading-none tracking-tight">AV <span class="font-script font-normal text-roseGoldDark">Fashion</span></span>
+            <span class="text-[11px] font-semibold tracking-[0.25em] text-roseGold uppercase block">Ladies & Baby Boutique</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-700">
+          <a href="#home" class="hover:text-roseGold transition relative py-1 hover-link active">Home</a>
+          <a href="#about" class="hover:text-roseGold transition relative py-1 hover-link">About Us</a>
+          <a href="#services" class="hover:text-roseGold transition relative py-1 hover-link">Services</a>
+          <a href="#baby-collection" class="hover:text-roseGold transition relative py-1 hover-link flex items-center gap-1">
+            <span>Baby Couture</span>
+            <span class="px-1.5 py-0.5 text-[9px] bg-roseGold/20 text-roseGoldDark font-bold rounded-full uppercase">Special</span>
+          </a>
+          <a href="#mom-daughter" class="hover:text-roseGold transition relative py-1 hover-link">Mom & Daughter</a>
+          <a href="#gallery" class="hover:text-roseGold transition relative py-1 hover-link">Designs</a>
+          <a href="#process" class="hover:text-roseGold transition relative py-1 hover-link">How It Works</a>
+          <a href="#contact" class="hover:text-roseGold transition relative py-1 hover-link">Contact</a>
+        </nav>
+
+        <!-- CTA Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#appointment" class="bg-gradient-to-r from-deepPlum to-roseGoldDark text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide shadow-md hover:shadow-lg hover:brightness-110 transition flex items-center gap-2">
+            <i class="fa-regular fa-calendar-check"></i>
+            <span>Book Stitching</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobileMenuBtn" aria-label="Open Mobile Menu" class="lg:hidden text-gray-700 p-2 focus:outline-none text-2xl">
+          <i class="fa-solid fa-bars" id="menuIcon"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-100 px-6 py-6 space-y-4 shadow-xl">
+      <a href="#home" class="block text-gray-800 font-medium py-2 border-b border-gray-50 mobile-link">முகப்பு (Home)</a>
+      <a href="#about" class="block text-gray-800 font-medium py-2 border-b border-gray-50 mobile-link">எங்களைப் பற்றி (About Us)</a>
+      <a href="#services" class="block text-gray-800 font-medium py-2 border-b border-gray-50 mobile-link">தையல் சேவைகள் (Services)</a>
+      <a href="#baby-collection" class="block text-roseGoldDark font-semibold py-2 border-b border-gray-50 mobile-link">👶 பெண் குழந்தைகள் உடைகள் (Baby Collection)</a>
+      <a href="#mom-daughter" class="block text-gray-800 font-medium py-2 border-b border-gray-50 mobile-link">💖 Mom & Daughter காம்போ</a>
+      <a href="#gallery" class="block text-gray-800 font-medium py-2 border-b border-gray-50 mobile-link">மாதிரி டிசைன்கள் (Gallery)</a>
+      <a href="#process" class="block text-gray-800 font-medium py-2 border-b border-gray-50 mobile-link">எப்படி ஆர்டர் செய்வது? (Process)</a>
+      <a href="#contact" class="block text-gray-800 font-medium py-2 mobile-link">தொடர்புக்கு (Contact)</a>
+      <div class="pt-2 flex flex-col gap-2">
+        <a href="#appointment" class="w-full text-center bg-deepPlum text-white py-3 rounded-xl font-medium mobile-link">
+          Stitching Appointment புக் செய்ய
+        </a>
+        <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20know%20about%20stitching%20services" target="_blank" class="w-full text-center bg-emerald-600 text-white py-3 rounded-xl font-medium flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp text-lg"></i> வாட்ஸ்அப் மெசேஜ் செய்ய
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative overflow-hidden pt-8 pb-16 lg:py-24 bg-gradient-to-b from-[#FAF4F0] via-white to-[#FAF7F5]">
+    <!-- Decorative background elements -->
+    <div class="absolute top-10 left-[-5%] w-72 h-72 bg-roseGold/10 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+    <div class="absolute bottom-10 right-[-5%] w-96 h-96 bg-deepPlum/5 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Content Column -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-roseGold/15 border border-roseGold/30 rounded-full text-deepPlum text-xs sm:text-sm font-medium">
+            <i class="fa-solid fa-sparkles text-roseGoldDark"></i>
+            <span>பெண்கள் & பெண் குழந்தைகளுக்கான பிரத்யேக தையலகம்</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif text-deepPlum font-bold leading-tight">
+            உங்களின் விருப்பப்படி <br class="hidden sm:inline">
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-roseGoldDark to-deepPlum italic font-normal font-script block sm:inline">Perfect Fit & Elegant</span>
+            ஆடைகள் தைத்து தருகிறோம்!
+          </h1>
+
+          <p class="text-gray-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+            Bridal Aari Work Blouses, Designer Chudidars, பெண் குழந்தைகளுக்கான பட்டு பாவாடை, பிறந்தநாள் Frocks மற்றும் டிரெண்டிங் <strong class="text-deepPlum font-semibold">Mom & Daughter Combo</strong> உடைகள் மிகத் துல்லியமான அளவில் தையல் செய்து தரப்படும்.
+          </p>
+
+          <!-- Feature Pills -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 text-xs sm:text-sm text-gray-700 font-medium">
+            <div class="flex items-center gap-2 bg-white/80 p-2.5 rounded-xl border border-roseGold/20 shadow-sm">
+              <i class="fa-solid fa-circle-check text-emerald-600 text-base"></i>
+              <span>100% Perfect Fitting</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/80 p-2.5 rounded-xl border border-roseGold/20 shadow-sm">
+              <i class="fa-solid fa-clock-rotate-left text-roseGoldDark text-base"></i>
+              <span>Express Delivery</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/80 p-2.5 rounded-xl border border-roseGold/20 shadow-sm col-span-2 sm:col-span-1">
+              <i class="fa-solid fa-heart text-rose-500 text-base"></i>
+              <span>Doorstep Pickup & Trial</span>
+            </div>
+          </div>
+
+          <!-- Hero Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-4 justify-center lg:justify-start">
+            <a href="#appointment" class="bg-deepPlum hover:bg-roseGoldDark text-white px-8 py-4 rounded-xl text-sm sm:text-base font-semibold shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-3">
+              <i class="fa-solid fa-tape"></i>
+              <span>தையலுக்கு முன்பதிவு செய்க</span>
+            </a>
+            <a href="https://wa.me/919876543210?text=Hi%20AV%20Fashion%2C%20I%20would%20like%20to%20know%20about%20stitching%20prices%20and%20designs." target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-xl text-sm sm:text-base font-semibold shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-3">
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+              <span>WhatsApp-ல் பேச</span>
+            </a>
+          </div>
+
+          <!-- Trust Counters -->
+          <div class="pt-8 border-t border-gray-200/60 grid grid-cols-3 gap-4 text-center">
+            <div>
+              <span class="block text-2xl sm:text-3xl font-serif font-bold text-deepPlum">1,500+</span>
+              <span class="text-xs text-gray-500 font-normal">மகிழ்ச்சியான வாடிக்கையாளர்கள்</span>
+            </div>
+            <div>
+              <span class="block text-2xl sm:text-3xl font-serif font-bold text-deepPlum">10+</span>
+              <span class="text-xs text-gray-500 font-normal">வருட அனுபவம்</span>
+            </div>
+            <div>
+              <span class="block text-2xl sm:text-3xl font-serif font-bold text-deepPlum">4.9 ★</span>
+              <span class="text-xs text-gray-500 font-normal">Customer Rating</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Visual Showcase / Hero Images -->
+        <div class="lg:col-span-5 relative">
+          
+          <!-- Decorative Frame & Floating Badges -->
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            
+            <!-- Main Hero Image (Ladies Designer Wear) -->
+            <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white group aspect-[4/5] relative">
+              <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80" 
+                   alt="Designer Blouse and Saree" 
+                   class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-deepPlum/70 via-transparent to-transparent flex items-end p-6">
+                <div class="text-white">
+                  <span class="text-xs uppercase tracking-widest text-roseGold font-semibold">Bridal & Festive</span>
+                  <p class="font-serif text-lg font-semibold">Aari Work & Designer Blouses</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Overlapping Baby Dress Image -->
+            <div class="absolute -bottom-8 -left-6 sm:-left-10 w-44 sm:w-52 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-white">
+              <img src="https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=600&q=80" 
+                   alt="Girl Baby Dress / Frock" 
+                   class="w-full h-44 object-cover object-center">
+              <div class="p-2.5 bg-white text-center">
+                <span class="text-[11px] font-bold text-roseGoldDark uppercase tracking-wide block">Baby Couture</span>
+                <span class="text-[10px] text-gray-500 block">Pattu Pavadai & Frocks</span>
+              </div>
+            </div>
+
+            <!-- Floating Official Luxury 3D Gold Logo Badge -->
+            <div class="absolute -top-6 -right-6 w-36 sm:w-44 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-400/60 bg-black hover:scale-105 transition-transform duration-300">
+              <img src="assets/images/av-fashion-luxury-logo.png" alt="AV Fashion Official Logo" class="w-full h-auto">
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Services Banner / Highlights -->
+  <section class="py-6 bg-deepPlum text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 text-center">
+        
+        <div class="p-3">
+          <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-roseGold/20 flex items-center justify-center text-roseGold">
+            <i class="fa-solid fa-ruler-combined text-lg"></i>
+          </div>
+          <h4 class="font-serif font-semibold text-sm sm:text-base">Custom Measurement</h4>
+          <p class="text-gray-300 text-xs">உங்கள் உடலமைப்புக்கேற்ற துல்லிய அளவு</p>
+        </div>
+
+        <div class="p-3">
+          <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-roseGold/20 flex items-center justify-center text-roseGold">
+            <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
+          </div>
+          <h4 class="font-serif font-semibold text-sm sm:text-base">Aari & Embroidery</h4>
+          <p class="text-gray-300 text-xs">நேர்த்தியான கைவேலைப்பாடுகள்</p>
+        </div>
+
+        <div class="p-3">
+          <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-roseGold/20 flex items-center justify-center text-roseGold">
+            <i class="fa-solid fa-baby text-lg"></i>
+          </div>
+          <h4 class="font-serif font-semibold text-sm sm:text-base">Baby Skin-Safe Fabric</h4>
+          <p class="text-gray-300 text-xs">குழந்தைகளுக்கு மென்மையான உள் லைனிங்</p>
+        </div>
+
+        <div class="p-3">
+          <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-roseGold/20 flex items-center justify-center text-roseGold">
+            <i class="fa-solid fa-truck-fast text-lg"></i>
+          </div>
+          <h4 class="font-serif font-semibold text-sm sm:text-base">Timely Delivery</h4>
+          <p class="text-gray-300 text-xs">சொன்ன தேதியில் பிசிரின்றி டெலிவரி</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 sm:py-24 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Image Grid -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="space-y-4">
+              <div class="rounded-2xl overflow-hidden shadow-md">
+                <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=600&q=80" 
+                     alt="Tailoring Fabric & Measuring" 
+                     class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition duration-500">
+              </div>
+              <div class="rounded-2xl overflow-hidden shadow-md">
+                <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=600&q=80" 
+                     alt="Sewing Machine Craftsmanship" 
+                     class="w-full h-36 sm:h-44 object-cover hover:scale-105 transition duration-500">
+              </div>
+            </div>
+            <div class="space-y-4 pt-6">
+              <div class="rounded-2xl overflow-hidden shadow-md">
+                <img src="https://images.unsplash.com/photo-1574634534894-89d7576c8259?auto=format&fit=crop&w=600&q=80" 
+                     alt="Embroidery and Details" 
+                     class="w-full h-36 sm:h-44 object-cover hover:scale-105 transition duration-500">
+              </div>
+              <div class="rounded-2xl overflow-hidden shadow-md">
+                <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80" 
+                     alt="Baby Dress Stitching" 
+                     class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition duration-500">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Content -->
+        <div class="lg:col-span-7 space-y-6 order-1 lg:order-2">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 bg-softBlush rounded-full text-roseGoldDark text-xs font-semibold uppercase tracking-wider">
+            எங்களைப் பற்றி • About AV Fashion
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl font-serif font-bold text-deepPlum leading-tight">
+            ஒவ்வொரு தையலிலும் அழகு & நேர்த்தி — பெண்களுக்கும், உங்கள் செல்லக் குழந்தைகளுக்கும்!
+          </h2>
+
+          <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+            எங்களின் <strong>AV Fashion Tailoring & Boutique</strong>-ல் பெண்களுக்கான பிரத்யேக பிளவுஸ் டிசைன்கள், சுடிதார், கவுன் மற்றும் பெண் குழந்தைகளுக்கான பாரம்பரிய பட்டு பாவாடை, பார்ட்டி வேர் ஆடைகள் மிக நுணுக்கமாக தைக்கப்படுகின்றன.
+          </p>
+
+          <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+            குறிப்பாக பெண் குழந்தைகளுக்கு தையல் செய்யும்போது, அவர்களின் மென்மையான சருமத்திற்கு எந்தவித உறுத்தலும் ஏற்படாத வகையில் பிரத்யேக சாஃப்ட் லைனிங் (Pure Cotton Soft Lining) பயன்படுத்தி தைக்கிறோம். உங்கள் விருப்பத்திற்கேற்ப Pinterest, Instagram-ல் நீங்கள் பார்க்கும் எந்த டிசைனையும் அப்படியே தையல் செய்து கொடுப்போம்.
+          </p>
+
+          <!-- Why Choose Us List -->
+          <div class="space-y-3 pt-2">
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-roseGold/20 text-roseGoldDark flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-check text-xs"></i>
+              </div>
+              <p class="text-sm text-gray-700"><strong>Instagram & Pinterest Reference:</strong> நீங்கள் காட்டும் போட்டோ அல்லது வீடியோ மாதிரியே தையல் செய்து தருகிறோம்.</p>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-roseGold/20 text-roseGoldDark flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-check text-xs"></i>
+              </div>
+              <p class="text-sm text-gray-700"><strong>Baby Soft Stitching:</strong> குழந்தைகளுக்கு குத்தாத zipper, மென்மையான தையல் & breathable துணி வகைகள்.</p>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-roseGold/20 text-roseGoldDark flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-check text-xs"></i>
+              </div>
+              <p class="text-sm text-gray-700"><strong>Free Alterations & Trial:</strong> தையலில் ஏதேனும் சிறிய மாற்றம் தேவையென்றால் இலவசமாக செய்து தருகிறோம்.</p>
+            </div>
+          </div>
+
+          <div class="pt-4 flex flex-wrap gap-4 items-center">
+            <a href="#services" class="bg-roseGold hover:bg-roseGoldDark text-white px-6 py-3 rounded-xl font-medium text-sm transition shadow">
+              தையல் சேவைகளைப் பார்க்க <i class="fa-solid fa-arrow-right ml-1"></i>
+            </a>
+            <div class="flex items-center gap-3 pl-2">
+              <div class="w-10 h-10 rounded-full bg-deepPlum/10 flex items-center justify-center text-deepPlum font-bold">
+                ✂️
+              </div>
+              <div>
+                <span class="text-xs text-gray-500 block">தொடர்புக்கு நேரடி எண்</span>
+                <span class="text-sm font-bold text-deepPlum">+91 98765 43210</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Ladies Stitching Services Section -->
+  <section id="services" class="py-16 sm:py-24 bg-[#FAF7F5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-roseGoldDark bg-roseGold/10 px-3 py-1 rounded-full">எங்கள் சேவைகள்</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-deepPlum mt-3 mb-4">
+          பெண்களுக்கான தையல் சேவைகள்
+        </h2>
+        <p class="text-gray-600 text-sm sm:text-base">
+          ஒவ்வொரு விசேஷத்திற்கும் உங்களுக்கான தனித்துவமான ஸ்டைல் & ஃபிட்டிங்
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Service Card 1: Bridal & Aari Blouse -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group flex flex-col">
+          <div class="h-60 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80" 
+                 alt="Bridal Aari Blouse Stitching" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+            <span class="absolute top-4 right-4 bg-deepPlum text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
+              Most Popular
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-roseGoldDark text-xs font-semibold uppercase mb-1">Bridal & Festive</div>
+              <h3 class="font-serif text-xl font-bold text-deepPlum mb-2">பிரைடல் & ஆரி ஒர்க் பிளவுஸ்</h3>
+              <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">
+                Princess Cut, Boat Neck, Katori Cut, Designer Back Neck, Maggam Work, Zardosi & Stone Work பிளவுஸ்கள் நேர்த்தியாக தைக்கப்படும்.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> துல்லியமான கட் & பெர்ஃபெக்ட் ஃபிட்டிங்</li>
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> Custom Latkan & Dori Handcrafted</li>
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> Express 24-48 மணிநேர டெலிவரி உண்டு</li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-gray-100 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] text-gray-400 block">ஆரம்ப விலை</span>
+                <span class="text-sm font-bold text-deepPlum">₹350 முதல்</span>
+              </div>
+              <a href="#appointment" class="text-xs font-semibold text-roseGoldDark hover:text-deepPlum flex items-center gap-1">
+                ஆர்டர் செய்ய <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 2: Salwar & Chudidar -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group flex flex-col">
+          <div class="h-60 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=700&q=80" 
+                 alt="Salwar and Chudidar Suit Stitching" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+            <span class="absolute top-4 right-4 bg-roseGoldDark text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
+              Comfort Fit
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-roseGoldDark text-xs font-semibold uppercase mb-1">Everyday & Party</div>
+              <h3 class="font-serif text-xl font-bold text-deepPlum mb-2">சுடிதார், சல்வார் & குர்தி</h3>
+              <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">
+                Anarkali Suits, Straight Cut Kurtis, Palazzo Pants, Patiala Salwar, Umbrella Cut சுடிதார்கள் மிக நேர்த்தியாக தைத்து தரப்படும்.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> Collar Neck & Designer Sleeves</li>
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> Pure Cotton Soft Inner Lining</li>
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> அலுவலகம் & கல்லூரிக்கு உகந்த மாடல்கள்</li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-gray-100 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] text-gray-400 block">ஆரம்ப விலை</span>
+                <span class="text-sm font-bold text-deepPlum">₹400 முதல்</span>
+              </div>
+              <a href="#appointment" class="text-xs font-semibold text-roseGoldDark hover:text-deepPlum flex items-center gap-1">
+                ஆர்டர் செய்ய <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 3: Lehengas & Gowns -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group flex flex-col">
+          <div class="h-60 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?auto=format&fit=crop&w=700&q=80" 
+                 alt="Lehenga & Reception Gown Stitching" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+            <span class="absolute top-4 right-4 bg-deepPlum text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
+              Grand Look
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-roseGoldDark text-xs font-semibold uppercase mb-1">Weddings & Receptions</div>
+              <h3 class="font-serif text-xl font-bold text-deepPlum mb-2">லெஹங்கா & பார்ட்டி கவுன்</h3>
+              <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">
+                Half Saree தாவணி செட்கள், Reception Party Gowns, Flared Lehengas மற்றும் Western Style மேக்ஸி ஆடைகள் தையல்.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> Can-can Net for High Volume Flare</li>
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> Custom Dupatta Borders & Tassels</li>
+                <li><i class="fa-solid fa-check text-roseGold mr-1.5"></i> Modern Fusion & Traditional Cut</li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-gray-100 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] text-gray-400 block">ஆரம்ப விலை</span>
+                <span class="text-sm font-bold text-deepPlum">₹800 முதல்</span>
+              </div>
+              <a href="#appointment" class="text-xs font-semibold text-roseGoldDark hover:text-deepPlum flex items-center gap-1">
+                ஆர்டர் செய்ய <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Special Girl Baby Collection Section -->
+  <section id="baby-collection" class="py-16 sm:py-24 bg-white relative overflow-hidden">
+    <!-- Background glow -->
+    <div class="absolute -top-20 -right-20 w-80 h-80 bg-roseGold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-deepPlum bg-roseGold/20 px-3.5 py-1 rounded-full inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-baby-carriage"></i>
+          Baby Couture Special
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-deepPlum mt-3 mb-4">
+          பெண் குழந்தைகளுக்கான பிரத்யேக ஆடைகள்
+        </h2>
+        <p class="text-gray-600 text-sm sm:text-base">
+          குழந்தைகளின் மென்மையான மேனிக்கு உறுத்தாத வகையிலும், விசேஷங்களில் இளவரசி போல ஜொலிக்கும் வகையிலும் தைத்து தருகிறோம்.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Baby Item 1: Pattu Pavadai -->
+        <div class="bg-[#FAF7F5] rounded-3xl p-5 hover:bg-white hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group">
+          <div class="h-48 rounded-2xl overflow-hidden mb-4 relative">
+            <img src="https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=600&q=80" 
+                 alt="Baby Pattu Pavadai" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute bottom-2 left-2 bg-white/90 backdrop-blur-sm text-[10px] font-bold text-deepPlum px-2 py-0.5 rounded">
+              0 - 12 Years
+            </span>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-1">பாரம்பரிய பட்டு பாவாடை</h3>
+          <p class="text-gray-500 text-xs mb-3 flex-1">
+            Pure Silk, Art Silk, Kanchi Border பாவாடை சட்டை. உள்ளே மென்மையான சாஃப்ட் காட்டன் லைனிங்.
+          </p>
+          <div class="text-xs font-bold text-roseGoldDark">
+            Custom Aari Work & Border Blouse
+          </div>
+        </div>
+
+        <!-- Baby Item 2: Birthday Frocks & Princess Gowns -->
+        <div class="bg-[#FAF7F5] rounded-3xl p-5 hover:bg-white hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group">
+          <div class="h-48 rounded-2xl overflow-hidden mb-4 relative">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" 
+                 alt="Baby Birthday Frock Princess Gown" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute bottom-2 left-2 bg-white/90 backdrop-blur-sm text-[10px] font-bold text-deepPlum px-2 py-0.5 rounded">
+              1st Birthday Special
+            </span>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-1">பிறந்தநாள் Frocks & Gowns</h3>
+          <p class="text-gray-500 text-xs mb-3 flex-1">
+            Tutu Frocks, Net Princess Gowns, Butterfly Design, Feather Dress மற்றும் பார்ட்டி உடைகள்.
+          </p>
+          <div class="text-xs font-bold text-roseGoldDark">
+            No-Itch Fabric & Soft Zippers
+          </div>
+        </div>
+
+        <!-- Baby Item 3: Naming Ceremony & Traditional -->
+        <div class="bg-[#FAF7F5] rounded-3xl p-5 hover:bg-white hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group">
+          <div class="h-48 rounded-2xl overflow-hidden mb-4 relative">
+            <img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=600&q=80" 
+                 alt="Baby Naming Ceremony Traditional Dress" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute bottom-2 left-2 bg-white/90 backdrop-blur-sm text-[10px] font-bold text-deepPlum px-2 py-0.5 rounded">
+              Newborn to 3 Years
+            </span>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-1">பெயர் சூட்டு விழா உடைகள்</h3>
+          <p class="text-gray-500 text-xs mb-3 flex-1">
+            Naming Ceremony, காதுகுத்து விசேஷம் மற்றும் விசேஷங்களுக்கு பாரம்பரிய பட்டு ஜிப்பா & பாவாடைகள்.
+          </p>
+          <div class="text-xs font-bold text-roseGoldDark">
+            Pure Cotton Breathable Lining
+          </div>
+        </div>
+
+        <!-- Baby Item 4: Dhoti & Kurti Set for Girls -->
+        <div class="bg-[#FAF7F5] rounded-3xl p-5 hover:bg-white hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group">
+          <div class="h-48 rounded-2xl overflow-hidden mb-4 relative">
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80" 
+                 alt="Indo Western Baby Dresses" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute bottom-2 left-2 bg-white/90 backdrop-blur-sm text-[10px] font-bold text-deepPlum px-2 py-0.5 rounded">
+              Trending Style
+            </span>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-1">Indo-Western & Dhoti Sets</h3>
+          <p class="text-gray-500 text-xs mb-3 flex-1">
+            Dhoti Pants with Peplum Top, Sharara Suits, மற்றும் டிரெண்டிங் ஃபெஸ்டிவல் உடைகள்.
+          </p>
+          <div class="text-xs font-bold text-roseGoldDark">
+            Easy to Wear & Comfortable
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Baby Care Guarantee Banner -->
+      <div class="mt-12 bg-babyPink border border-rose-100 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 rounded-full bg-roseGold/30 flex items-center justify-center text-deepPlum text-2xl shrink-0">
+            <i class="fa-solid fa-shield-heart"></i>
+          </div>
+          <div>
+            <h4 class="font-serif font-bold text-deepPlum text-base sm:text-lg">குழந்தைகளுக்கான எங்களின் உறுதிமொழி (Skin Safety Guarantee)</h4>
+            <p class="text-gray-600 text-xs sm:text-sm">நாங்கள் பயன்படுத்தும் அனைத்து லைனிங் துணிகளும் 100% தூய பருத்தி (Pure Cotton). தையல் ஓரங்கள் குழந்தையின் சருமத்தில் குத்தாதவாறு Concealed Seam முறையில் தைக்கப்படும்.</p>
+          </div>
+        </div>
+        <a href="#appointment" class="whitespace-nowrap bg-deepPlum text-white text-xs sm:text-sm font-semibold px-6 py-3 rounded-xl hover:bg-roseGoldDark transition">
+          குழந்தை ஆடை ஆர்டர் செய்ய
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Mom & Daughter Combo Special Section -->
+  <section id="mom-daughter" class="py-16 sm:py-24 bg-gradient-to-r from-deepPlum to-[#6B2035] text-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Showcase Text -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-full text-roseGold text-xs font-semibold">
+            <i class="fa-solid fa-heart"></i>
+            <span>Our Most Loved Feature</span>
+          </div>
+
+          <h2 class="text-3xl sm:text-5xl font-serif font-bold leading-tight">
+            Mom & Daughter <br>
+            <span class="italic font-script text-roseGold text-4xl sm:text-6xl font-normal">Matching Combo</span> உடைகள்!
+          </h2>
+
+          <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+            அம்மாவும் மகளும் ஒரே மாதிரி பட்டு புடவை & பட்டு பாவாடை, ஒரே டிசைன் லெஹங்கா, அல்லது ஒரே மாதிரியான ஃபிராக் அணிய ஆசையா?
+          </p>
+
+          <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
+            உங்களின் ஒரே புடவையில் இருந்து அம்மாவுக்கு பிளவுஸ் மற்றும் மகளுக்கு அழகிய பட்டு பாவாடை சட்டை (Old Saree Conversion into Mom-Daughter Combo) அல்லது புதிய ஃபேப்ரிக் எடுத்து மேட்சிங் டிசைன் செய்து தருகிறோம்!
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 pt-2">
+            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/10">
+              <i class="fa-solid fa-camera text-roseGold text-lg mb-1 block"></i>
+              <h4 class="font-bold text-sm">Photoshoot Ready</h4>
+              <p class="text-gray-300 text-xs">பிறந்தநாள் & குடும்ப விசேஷ போட்டோக்களுக்கு பெர்ஃபெக்ட் லுக்.</p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/10">
+              <i class="fa-solid fa-recycle text-roseGold text-lg mb-1 block"></i>
+              <h4 class="font-bold text-sm">Old Saree Re-use</h4>
+              <p class="text-gray-300 text-xs">அம்மாவின் திருமண பட்டு புடவையை அழகிய காம்போவாக மாற்றலாம்.</p>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <a href="https://wa.me/919876543210?text=Hi%20AV%20Fashion%2C%20I%20am%20interested%20in%20Mom%20and%20Daughter%20Matching%20Combo%20stitching." target="_blank" class="inline-flex items-center gap-3 bg-white text-deepPlum hover:bg-roseGold hover:text-white px-8 py-3.5 rounded-xl font-bold text-sm transition-all duration-300 shadow-lg">
+              <i class="fa-brands fa-whatsapp text-emerald-600 text-lg"></i>
+              <span>காம்போ டிசைன் பற்றி பேச வாட்ஸ்அப் பண்ணுங்க</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right Visual -->
+        <div class="lg:col-span-6">
+          <div class="relative">
+            <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white/20">
+              <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=800&q=80" 
+                   alt="Mother and Daughter in Matching Outfits" 
+                   class="w-full h-[400px] sm:h-[480px] object-cover">
+            </div>
+
+            <div class="absolute -bottom-6 -right-6 sm:bottom-6 sm:right-6 bg-white text-gray-800 p-4 rounded-2xl shadow-xl max-w-xs border border-gray-100 hidden sm:block">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">💖</span>
+                <div>
+                  <p class="text-xs font-bold text-deepPlum">அம்மா & மகள் ஸ்பெஷல்</p>
+                  <p class="text-[11px] text-gray-500">100% மேட்சிங் எம்பிராய்டரி & கலர் காம்பினேஷன்</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Gallery / Portfolio Showcase -->
+  <section id="gallery" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-roseGoldDark bg-roseGold/10 px-3 py-1 rounded-full">Gallery</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-deepPlum mt-3 mb-4">
+          எங்களின் சமீபத்திய தையல் படைப்புகள்
+        </h2>
+        <p class="text-gray-600 text-sm">
+          நாங்கள் தைத்துக் கொடுத்த சில அழகிய டிசைன்கள். உங்கள் சாய்ஸ் எதுவென்று சொல்லுங்கள்!
+        </p>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap justify-center gap-2 mt-8" id="galleryFilters">
+          <button data-filter="all" class="filter-btn active-filter px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">
+            அனைத்தும் (All)
+          </button>
+          <button data-filter="blouse" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">
+            ஆரி & பிளவுஸ் (Blouses)
+          </button>
+          <button data-filter="baby" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">
+            குழந்தைகள் ஆடை (Baby Dresses)
+          </button>
+          <button data-filter="combo" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">
+            Mom & Daughter Combo
+          </button>
+          <button data-filter="salwar" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">
+            சுடிதார் & கவுன் (Salwar/Gowns)
+          </button>
+        </div>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
+        
+        <!-- Gallery 1: Blouse -->
+        <div class="gallery-item group rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition relative bg-gray-100" data-category="blouse">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80" alt="Bridal Blouse" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-6 flex flex-col justify-end text-white">
+            <span class="text-xs text-roseGold font-bold uppercase">Bridal Collection</span>
+            <h4 class="font-serif font-bold text-lg">Heavy Aari Work Blouse</h4>
+            <p class="text-xs text-gray-300">Custom Peacock & Floral Motifs</p>
+          </div>
+        </div>
+
+        <!-- Gallery 2: Baby Dress -->
+        <div class="gallery-item group rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition relative bg-gray-100" data-category="baby">
+          <img src="https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=600&q=80" alt="Baby Pattu Pavadai" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-6 flex flex-col justify-end text-white">
+            <span class="text-xs text-roseGold font-bold uppercase">Baby Traditional</span>
+            <h4 class="font-serif font-bold text-lg">Pure Silk Pattu Pavadai</h4>
+            <p class="text-xs text-gray-300">Zari Border with Soft Inner Lining</p>
+          </div>
+        </div>
+
+        <!-- Gallery 3: Mom Daughter Combo -->
+        <div class="gallery-item group rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition relative bg-gray-100" data-category="combo">
+          <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=600&q=80" alt="Mom and Daughter Matching Dress" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-6 flex flex-col justify-end text-white">
+            <span class="text-xs text-roseGold font-bold uppercase">Family Festive</span>
+            <h4 class="font-serif font-bold text-lg">Mom & Daughter Festive Combo</h4>
+            <p class="text-xs text-gray-300">Matching Color Palette & Neck Pattern</p>
+          </div>
+        </div>
+
+        <!-- Gallery 4: Salwar / Suit -->
+        <div class="gallery-item group rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition relative bg-gray-100" data-category="salwar">
+          <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=600&q=80" alt="Designer Salwar Suit" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-6 flex flex-col justify-end text-white">
+            <span class="text-xs text-roseGold font-bold uppercase">Casual & Party</span>
+            <h4 class="font-serif font-bold text-lg">Designer Anarkali Salwar</h4>
+            <p class="text-xs text-gray-300">Flared Cut with Thread Work</p>
+          </div>
+        </div>
+
+        <!-- Gallery 5: Baby Princess Frock -->
+        <div class="gallery-item group rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition relative bg-gray-100" data-category="baby">
+          <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" alt="Baby Birthday Frock" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-6 flex flex-col justify-end text-white">
+            <span class="text-xs text-roseGold font-bold uppercase">1st Birthday Outfit</span>
+            <h4 class="font-serif font-bold text-lg">Princess Tutu Birthday Frock</h4>
+            <p class="text-xs text-gray-300">Multi-tier Soft Net & Satin</p>
+          </div>
+        </div>
+
+        <!-- Gallery 6: Reception Lehenga -->
+        <div class="gallery-item group rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition relative bg-gray-100" data-category="salwar">
+          <img src="https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?auto=format&fit=crop&w=600&q=80" alt="Reception Lehenga" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-6 flex flex-col justify-end text-white">
+            <span class="text-xs text-roseGold font-bold uppercase">Grand Reception</span>
+            <h4 class="font-serif font-bold text-lg">Embroidered Reception Lehenga</h4>
+            <p class="text-xs text-gray-300">High Volume Flare with Custom Blouse</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- How It Works (Simple 4-Step Process) -->
+  <section id="process" class="py-16 sm:py-24 bg-[#FAF7F5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-roseGoldDark bg-roseGold/10 px-3 py-1 rounded-full">Easy Process</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-deepPlum mt-3 mb-4">
+          தையல் செய்ய 4 எளிய வழிகள்
+        </h2>
+        <p class="text-gray-600 text-sm">
+          எங்களிடம் ஆடைகள் தைப்பது மிக எளிதானது!
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Step 1 -->
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 text-center relative">
+          <div class="w-12 h-12 bg-roseGold/20 text-deepPlum font-serif font-bold text-xl rounded-2xl flex items-center justify-center mx-auto mb-4">
+            1
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-2">டிசைன் தேர்வு</h3>
+          <p class="text-gray-500 text-xs leading-relaxed">
+            உங்கள் விரும்பிய டிசைன் அல்லது Pinterest / Instagram போட்டோவை எங்களிடம் காட்டுங்கள்.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 text-center relative">
+          <div class="w-12 h-12 bg-roseGold/20 text-deepPlum font-serif font-bold text-xl rounded-2xl flex items-center justify-center mx-auto mb-4">
+            2
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-2">துல்லிய அளவு எடுத்தல்</h3>
+          <p class="text-gray-500 text-xs leading-relaxed">
+            எங்கள் கடைக்கு வரலாம் அல்லது உங்கள் பழைய அளவு துணியை கொடுத்து அனுப்பலாம்.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 text-center relative">
+          <div class="w-12 h-12 bg-roseGold/20 text-deepPlum font-serif font-bold text-xl rounded-2xl flex items-center justify-center mx-auto mb-4">
+            3
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-2">நேர்த்தியான தையல்</h3>
+          <p class="text-gray-500 text-xs leading-relaxed">
+            Master Tailors கொண்டு சிறந்த ஃபினிஷிங் மற்றும் கட் உடன் தைக்கப்படும்.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 text-center relative">
+          <div class="w-12 h-12 bg-roseGold/20 text-deepPlum font-serif font-bold text-xl rounded-2xl flex items-center justify-center mx-auto mb-4">
+            4
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-2">ட்ரையல் & டெலிவரி</h3>
+          <p class="text-gray-500 text-xs leading-relaxed">
+            சொன்ன நாளில் டெலிவரி! ஏதேனும் மாற்றம் தேவையென்றால் உடனே சரிசெய்து தரப்படும்.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Appointment / Booking Section -->
+  <section id="appointment" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-gradient-to-br from-[#FAF3F0] to-[#F5ECE8] rounded-3xl p-6 sm:p-10 lg:p-14 border border-roseGold/20 shadow-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          
+          <!-- Form Header & Info -->
+          <div class="lg:col-span-5 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-roseGoldDark bg-white px-3 py-1 rounded-full shadow-sm">
+              Instant Booking
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-serif font-bold text-deepPlum leading-tight">
+              தையல் வேலைக்கு முன்பதிவு செய்யுங்கள்!
+            </h2>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              கீழே உள்ள படிவத்தைப் பூர்த்தி செய்து உங்கள் விபரங்களை அனுப்புங்கள். நாங்கள் உடனடியாக உங்களை WhatsApp அல்லது போன் மூலமாக தொடர்பு கொள்வோம்.
+            </p>
+
+            <div class="space-y-3 pt-2 text-sm text-gray-700">
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-check-double text-emerald-600"></i>
+                <span>முன்பதிவு இலவசம் & ஆலோசனைகள் இலவசம்</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-check-double text-emerald-600"></i>
+                <span>Doorstep Measurement & Pickup Available</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-check-double text-emerald-600"></i>
+                <span>Express Delivery for Urgent Events</span>
+              </div>
+            </div>
+
+            <!-- Tailor Contact Card -->
+            <div class="p-4 bg-white rounded-2xl shadow-sm border border-roseGold/30 flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-deepPlum text-white flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-phone-volume"></i>
+              </div>
+              <div>
+                <p class="text-xs text-gray-500">நேரடியாக பேச அழைக்கவும்</p>
+                <a href="tel:+919876543210" class="text-base font-bold text-deepPlum hover:text-roseGoldDark transition">
+                  +91 98765 43210
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Interactive Form -->
+          <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl shadow-lg border border-gray-100">
+            <form id="tailorBookingForm" class="space-y-4">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="custName" class="block text-xs font-semibold text-gray-700 mb-1">உங்கள் பெயர் (Name) *</label>
+                  <input type="text" id="custName" required placeholder="உதா: பிரியா அல்லது கவிதா" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-roseGold/50 text-sm">
+                </div>
+                <div>
+                  <label for="custPhone" class="block text-xs font-semibold text-gray-700 mb-1">மொபைல் எண் (WhatsApp No) *</label>
+                  <input type="tel" id="custPhone" required placeholder="98765 43210" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-roseGold/50 text-sm">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="serviceType" class="block text-xs font-semibold text-gray-700 mb-1">தேவைப்படும் தையல் சேவை *</label>
+                  <select id="serviceType" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-roseGold/50 text-sm bg-white">
+                    <option value="Aari Work Bridal Blouse">ஆரி ஒர்க் / பிரைடல் பிளவுஸ் (Bridal Blouse)</option>
+                    <option value="Normal / Lining Blouse">சாதாரண / லைனிங் பிளவுஸ் (Lining Blouse)</option>
+                    <option value="Baby Pattu Pavadai">பெண் குழந்தை பட்டு பாவாடை (Baby Pavadai)</option>
+                    <option value="Baby Birthday Frock / Gown">பிறந்தநாள் Frock / கவுன் (Birthday Frock)</option>
+                    <option value="Mom & Daughter Combo">Mom & Daughter காம்போ (Matching Combo)</option>
+                    <option value="Chudidar / Salwar Suit">சுடிதார் / சல்வார் (Salwar Suit)</option>
+                    <option value="Lehenga / Half Saree">லெஹங்கா / தாவணி (Lehenga/Half Saree)</option>
+                    <option value="Other / Alteration">பிற தையல் & ஆல்டரேஷன் (Other)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="preferredDate" class="block text-xs font-semibold text-gray-700 mb-1">எப்போது துணி தர விரும்புகிறீர்கள்?</label>
+                  <input type="date" id="preferredDate" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-roseGold/50 text-sm">
+                </div>
+              </div>
+
+              <div>
+                <label for="custNotes" class="block text-xs font-semibold text-gray-700 mb-1">விசேஷ தேதி அல்லது டிசைன் விவரங்கள் (Optional)</label>
+                <textarea id="custNotes" rows="3" placeholder="எ.கா: குழந்தையின் 1st Birthday-க்கு பிங்க் கலர் பிராக் வேணும்..." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-roseGold/50 text-sm"></textarea>
+              </div>
+
+              <!-- Measurement Mode Preference -->
+              <div>
+                <label class="block text-xs font-semibold text-gray-700 mb-2">அளவு எப்படி கொடுக்க விரும்புகிறீர்கள்?</label>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                  <label class="flex items-center gap-2 p-3 border rounded-xl cursor-pointer hover:bg-softBlush transition">
+                    <input type="radio" name="measureMode" value="கடைக்கு வருகிறேன்" checked class="text-deepPlum focus:ring-roseGold">
+                    <span>கடைக்கு வருகிறேன்</span>
+                  </label>
+                  <label class="flex items-center gap-2 p-3 border rounded-xl cursor-pointer hover:bg-softBlush transition">
+                    <input type="radio" name="measureMode" value="பழைய அளவு துணி தருகிறேன்" class="text-deepPlum focus:ring-roseGold">
+                    <span>அளவு துணி தருகிறேன்</span>
+                  </label>
+                  <label class="flex items-center gap-2 p-3 border rounded-xl cursor-pointer hover:bg-softBlush transition">
+                    <input type="radio" name="measureMode" value="Doorstep Pickup தேவை" class="text-deepPlum focus:ring-roseGold">
+                    <span>Doorstep Pickup</span>
+                  </label>
+                </div>
+              </div>
+
+              <button type="submit" class="w-full bg-deepPlum hover:bg-roseGoldDark text-white font-semibold py-4 rounded-xl text-sm sm:text-base transition duration-300 shadow-md flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>வாட்ஸ்அப் மூலம் உடனடியாக புக் செய்ய (Book via WhatsApp)</span>
+              </button>
+
+              <p class="text-[11px] text-center text-gray-400 mt-2">
+                * உங்கள் விவரங்களை உள்ளிட்டவுடன் உங்கள் WhatsApp தானாகவே தேவையான தகவலுடன் திறக்கும்.
+              </p>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Customer Reviews / Testimonials -->
+  <section class="py-16 sm:py-24 bg-[#FAF7F5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-roseGoldDark bg-roseGold/10 px-3 py-1 rounded-full">Testimonials</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-deepPlum mt-3 mb-4">
+          வாடிக்கையாளர்களின் திருப்திகரமான கருத்துக்கள்
+        </h2>
+        <p class="text-gray-600 text-sm">
+          எங்களிடம் தைத்த வாடிக்கையாளர்களின் அனுபவங்கள்
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Review 1 -->
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 flex flex-col justify-between">
+          <div>
+            <div class="flex text-amber-400 text-sm mb-3">
+              ★★★★★
+            </div>
+            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">
+              "என் மகளின் முதல் பிறந்தநாளுக்கு Tutu Frock தைத்துக் கொடுத்தார்கள். குழந்தைக்கு உள்ளே துணி குத்தாமல் ரொம்ப சாஃப்டா இருந்தது! போட்டோவில் குழந்தை ரொம்ப அழகா தெரிந்தாள். மிக்க நன்றி!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-gray-50">
+            <div class="w-9 h-9 rounded-full bg-roseGold/30 text-deepPlum font-bold flex items-center justify-center text-xs">
+              சு
+            </div>
+            <div>
+              <h5 class="text-xs font-bold text-gray-800">சுபஸ்ரீ ரமேஷ்</h5>
+              <span class="text-[10px] text-gray-400">Baby Birthday Frock</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 flex flex-col justify-between">
+          <div>
+            <div class="flex text-amber-400 text-sm mb-3">
+              ★★★★★
+            </div>
+            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">
+              "திருமணத்திற்கான ஆரி ஒர்க் பிளவுஸ் இங்கு கொடுத்தேன். நான் Pinterest-ல் காட்டிய டிசைனை விட மிக அழகாக, சரியான ஃபிட்டிங்கில் சொன்ன தேதிக்கு 2 நாட்களுக்கு முன்பே கொடுத்துவிட்டார்கள்!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-gray-50">
+            <div class="w-9 h-9 rounded-full bg-roseGold/30 text-deepPlum font-bold flex items-center justify-center text-xs">
+              தீ
+            </div>
+            <div>
+              <h5 class="text-xs font-bold text-gray-800">தீபிகா சந்திரன்</h5>
+              <span class="text-[10px] text-gray-400">Bridal Aari Blouse</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 flex flex-col justify-between">
+          <div>
+            <div class="flex text-amber-400 text-sm mb-3">
+              ★★★★★
+            </div>
+            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">
+              "என் பழைய பட்டுப் புடவையில் எனக்கும் என் 3 வயது மகளுக்கும் மேட்சிங் காம்போ செய்து கொடுத்தார்கள். ஃபினிஷிங் சூப்பரா இருந்தது. எல்லோரும் எங்கே தைத்தீர்கள் என்று கேட்டார்கள்!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-gray-50">
+            <div class="w-9 h-9 rounded-full bg-roseGold/30 text-deepPlum font-bold flex items-center justify-center text-xs">
+              அ
+            </div>
+            <div>
+              <h5 class="text-xs font-bold text-gray-800">அனிதா கார்த்திக்</h5>
+              <span class="text-[10px] text-gray-400">Mom & Daughter Combo</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-roseGoldDark bg-roseGold/10 px-3 py-1 rounded-full">FAQs</span>
+        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-deepPlum mt-3">அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+      </div>
+
+      <div class="space-y-3" id="faqAccordion">
+        
+        <div class="border border-gray-200 rounded-2xl p-4 cursor-pointer faq-item">
+          <div class="flex justify-between items-center font-semibold text-sm sm:text-base text-gray-800">
+            <span>தையல் செய்ய எவ்வளவு நாட்கள் ஆகும்? (Delivery Time)</span>
+            <i class="fa-solid fa-chevron-down text-xs text-roseGoldDark transition-transform"></i>
+          </div>
+          <div class="faq-answer hidden text-xs sm:text-sm text-gray-600 pt-3 border-t border-gray-100 mt-3 leading-relaxed">
+            சாதாரண பிளவுஸ் மற்றும் சுடிதார்களுக்கு 2 முதல் 4 நாட்கள் ஆகும். ஆரி ஒர்க் மற்றும் பிரைடல் வேலைப்பாடுகளுக்கு 5 முதல் 7 நாட்கள் ஆகும். அவசர தேவைகளுக்கு 24 மணிநேர Express Delivery வசதியும் உண்டு.
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-2xl p-4 cursor-pointer faq-item">
+          <div class="flex justify-between items-center font-semibold text-sm sm:text-base text-gray-800">
+            <span>குழந்தைகளுக்கு துணி குத்தாமல் இருக்குமா?</span>
+            <i class="fa-solid fa-chevron-down text-xs text-roseGoldDark transition-transform"></i>
+          </div>
+          <div class="faq-answer hidden text-xs sm:text-sm text-gray-600 pt-3 border-t border-gray-100 mt-3 leading-relaxed">
+            நிச்சயமாக! பெண் குழந்தைகளுக்கு தைக்கும் அனைத்து ஆடைகளுக்கும் 100% தூய பருத்தி (Pure Cotton) சாஃப்ட் லைனிங் துணி வைத்து, தையல் விளிம்புகள் குழந்தையின் உடம்பில் உரசாதவாறு விசேஷமாக தைக்கிறோம்.
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-2xl p-4 cursor-pointer faq-item">
+          <div class="flex justify-between items-center font-semibold text-sm sm:text-base text-gray-800">
+            <span>பழைய பட்டுப் புடவையில் இருந்து அம்மா & மகளுக்கு டிரஸ் தைக்கலாமா?</span>
+            <i class="fa-solid fa-chevron-down text-xs text-roseGoldDark transition-transform"></i>
+          </div>
+          <div class="faq-answer hidden text-xs sm:text-sm text-gray-600 pt-3 border-t border-gray-100 mt-3 leading-relaxed">
+            தாராளமாக தைக்கலாம்! இதுவே எங்களின் மிகவும் பிரபலமான ஸ்பெஷாலிட்டி. உங்கள் பழைய பட்டுப் புடவையை கொண்டு அம்மாவுக்கு பிளவுஸ்/கவுன் மற்றும் மகளுக்கு பட்டு பாவாடை அல்லது ஃபிராக் என அழகான மேட்சிங் காம்போ செய்து தருகிறோம்.
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-2xl p-4 cursor-pointer faq-item">
+          <div class="flex justify-between items-center font-semibold text-sm sm:text-base text-gray-800">
+            <span>அளவு சரியில்லையென்றால் ஆல்டரேஷன் செய்து தருவீர்களா?</span>
+            <i class="fa-solid fa-chevron-down text-xs text-roseGoldDark transition-transform"></i>
+          </div>
+          <div class="faq-answer hidden text-xs sm:text-sm text-gray-600 pt-3 border-t border-gray-100 mt-3 leading-relaxed">
+            ஆம், உங்களுக்கு 100% திருப்தி ஏற்படும் வரை இலவசமாக Alteration செய்து தரப்படும்.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section id="contact" class="py-16 sm:py-24 bg-[#FAF7F5] border-t border-gray-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-roseGoldDark bg-roseGold/10 px-3 py-1 rounded-full">Contact Us</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-deepPlum mt-3 mb-4">
+          எங்களை தொடர்பு கொள்ள
+        </h2>
+        <p class="text-gray-600 text-sm">
+          எங்கள் தையலகத்திற்கு நேரடியாக வருகை தரலாம் அல்லது போன் மூலம் அழைக்கலாம்
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Address Card -->
+        <div class="bg-white p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
+          <div class="w-14 h-14 rounded-full bg-roseGold/20 text-deepPlum flex items-center justify-center text-2xl mb-4">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-2">முகவரி (Address)</h3>
+          <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">
+            AV Fashion Tailoring & Boutique,<br>
+            Main Road, Near Bus Stand,<br>
+            (Easily Accessible Location)<br>
+            Tamil Nadu, India.
+          </p>
+          <a href="https://maps.google.com" target="_blank" class="text-xs font-bold text-roseGoldDark hover:underline inline-flex items-center gap-1">
+            Google Maps-ல் பார்க்க <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+
+        <!-- Phone & WhatsApp Card -->
+        <div class="bg-white p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
+          <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-4">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-2">தொலைபேசி & வாட்ஸ்அப்</h3>
+          <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">
+            உடனடி பதில் மற்றும் ஆலோசனைகளுக்கு:<br>
+            <strong class="text-deepPlum text-base">+91 98765 43210</strong><br>
+            <span class="text-xs text-gray-500">+91 91234 56789</span>
+          </p>
+          <a href="https://wa.me/919876543210?text=Hi%20AV%20Fashion" target="_blank" class="bg-emerald-600 text-white px-5 py-2.5 rounded-full text-xs font-semibold hover:bg-emerald-700 transition flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Chat
+          </a>
+        </div>
+
+        <!-- Timings Card -->
+        <div class="bg-white p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
+          <div class="w-14 h-14 rounded-full bg-roseGold/20 text-deepPlum flex items-center justify-center text-2xl mb-4">
+            <i class="fa-regular fa-clock"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-deepPlum mb-2">வேலை நேரம் (Timings)</h3>
+          <div class="text-gray-600 text-xs sm:text-sm space-y-1.5 mb-4">
+            <p><strong>திங்கள் முதல் சனி:</strong> 9:30 AM - 8:30 PM</p>
+            <p><strong>ஞாயிற்றுக்கிழமை:</strong> 10:00 AM - 2:00 PM</p>
+            <p class="text-roseGoldDark font-semibold text-xs pt-1">விசேஷ நாட்களில் முன்கூட்டியே முன்பதிவு செய்யலாம்</p>
+          </div>
+          <a href="#appointment" class="text-xs font-bold text-deepPlum hover:underline">
+            நேரடி முன்பதிவு செய்ய →
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-deepPlum text-white pt-12 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+        
+        <!-- Col 1 -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-2">
+            <img src="assets/images/logo.png" alt="AV Fashion Logo" class="w-10 h-10 rounded-full object-cover border border-amber-300/40">
+            <span class="font-serif font-bold text-xl text-roseGold">AV <span class="font-script font-normal text-white">Fashion</span></span>
+          </div>
+          <p class="text-gray-300 text-xs leading-relaxed">
+            பெண்கள் மற்றும் பெண் குழந்தைகளுக்கான நேர்த்தியான, மிகத் துல்லியமான தையல் மற்றும் டிசைனிங் பூட்டிக்.
+          </p>
+          <div class="flex gap-3 text-sm text-gray-300 pt-1">
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-roseGold transition"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-roseGold transition"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-roseGold transition"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Services -->
+        <div>
+          <h4 class="font-serif font-bold text-sm text-roseGold mb-3 uppercase tracking-wider">சேவைகள்</h4>
+          <ul class="text-xs text-gray-300 space-y-2">
+            <li><a href="#services" class="hover:text-roseGold transition">ஆரி ஒர்க் & பிரைடல் பிளவுஸ்</a></li>
+            <li><a href="#services" class="hover:text-roseGold transition">சுடிதார் & சல்வார் தையல்</a></li>
+            <li><a href="#baby-collection" class="hover:text-roseGold transition">பெண் குழந்தைகள் பட்டு பாவாடை</a></li>
+            <li><a href="#baby-collection" class="hover:text-roseGold transition">பிறந்தநாள் Tutu Frocks & கவுன்</a></li>
+            <li><a href="#mom-daughter" class="hover:text-roseGold transition">Mom & Daughter Combo உடைகள்</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Quick Links -->
+        <div>
+          <h4 class="font-serif font-bold text-sm text-roseGold mb-3 uppercase tracking-wider">முக்கிய இணைப்புகள்</h4>
+          <ul class="text-xs text-gray-300 space-y-2">
+            <li><a href="#home" class="hover:text-roseGold transition">முகப்பு (Home)</a></li>
+            <li><a href="#about" class="hover:text-roseGold transition">எங்களைப் பற்றி (About Us)</a></li>
+            <li><a href="#gallery" class="hover:text-roseGold transition">டிசைன் கேலரி (Gallery)</a></li>
+            <li><a href="#appointment" class="hover:text-roseGold transition">முன்பதிவு (Book Stitching)</a></li>
+            <li><a href="#contact" class="hover:text-roseGold transition">தொடர்புக்கு (Contact)</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact info -->
+        <div>
+          <h4 class="font-serif font-bold text-sm text-roseGold mb-3 uppercase tracking-wider">தொடர்பு விபரம்</h4>
+          <p class="text-xs text-gray-300 leading-relaxed mb-2">
+            <i class="fa-solid fa-phone mr-1.5 text-roseGold"></i> +91 98765 43210
+          </p>
+          <p class="text-xs text-gray-300 leading-relaxed mb-2">
+            <i class="fa-brands fa-whatsapp mr-1.5 text-roseGold"></i> +91 98765 43210
+          </p>
+          <p class="text-xs text-gray-300 leading-relaxed">
+            <i class="fa-solid fa-location-dot mr-1.5 text-roseGold"></i> மெயின் ரோடு, பஸ் நிலையம் அருகில், தமிழ்நாடு.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-400 gap-2">
+        <p>© 2026 AV Fashion Tailoring & Boutique. All rights reserved.</p>
+        <p class="flex items-center gap-1">Made with <i class="fa-solid fa-heart text-rose-500"></i> for Ladies & Baby Couture</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Sticky Action Buttons (Call & WhatsApp) for Mobile & Desktop -->
+  <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+    
+    <!-- Phone Call Button -->
+    <a href="tel:+919876543210" aria-label="Call Tailor" class="w-12 h-12 sm:w-14 sm:h-14 bg-deepPlum text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition duration-300 group border-2 border-white">
+      <i class="fa-solid fa-phone text-lg sm:text-xl"></i>
+      <span class="absolute right-16 bg-deepPlum text-white text-xs px-3 py-1.5 rounded-lg whitespace-nowrap shadow-md opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none hidden sm:block">
+        அழைக்க: +91 98765 43210
+      </span>
+    </a>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210?text=Hi%20AV%20Fashion%2C%20I%20want%20to%20inquire%20about%20stitching%20services." target="_blank" aria-label="Chat on WhatsApp" class="w-12 h-12 sm:w-14 sm:h-14 bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition duration-300 pulse-green group border-2 border-white">
+      <i class="fa-brands fa-whatsapp text-2xl sm:text-3xl"></i>
+      <span class="absolute right-16 bg-emerald-600 text-white text-xs px-3 py-1.5 rounded-lg whitespace-nowrap shadow-md opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none hidden sm:block">
+        வாட்ஸ்அப் சாட் (WhatsApp Chat)
+      </span>
+    </a>
+
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
